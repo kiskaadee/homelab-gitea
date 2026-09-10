@@ -10,7 +10,6 @@ networks:
 env:
   SSH_DOMAIN: "gitea.roadtotech.me"
   SSH_PORT: "2223"
-  GITEA_RUNNER_TOKEN: ""
 deployment:
   branch: "main"
   actions:
