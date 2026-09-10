@@ -13,6 +13,7 @@ services:
       - GITEA__server__SSH_PORT=${SSH_PORT:-2223}
       - GITEA__server__SSH_LISTEN_PORT=22
       - GITEA__server__ROOT_URL=https://${SERVICE_DOMAIN}
+      - GITEA__webhook__ALLOWED_HOST_LIST=192.168.1.36,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,private,loopback,external
     ports:
       - "${SSH_PORT:-2223}:22"
     volumes:
