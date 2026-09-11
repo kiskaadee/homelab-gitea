@@ -45,7 +45,7 @@ services:
       - GITEA_INSTANCE_URL=https://${SERVICE_DOMAIN}
       - GITEA_RUNNER_REGISTRATION_TOKEN=${GITEA_RUNNER_TOKEN:-}
       - GITEA_RUNNER_NAME=homelab-runner
-      - GITEA_RUNNER_LABELS=ubuntu-latest:docker://python:3.11-slim,ubuntu-22.04:docker://python:3.11-slim
+      - GITEA_RUNNER_LABELS=ubuntu-latest:docker://ghcr.io/catthehacker/ubuntu:act-latest,ubuntu-22.04:docker://ghcr.io/catthehacker/ubuntu:act-latest
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - ${DATA_PATH:-./data}/runner:/data
